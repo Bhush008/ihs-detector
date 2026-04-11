@@ -13,7 +13,7 @@ import os
 # =====================================================
 # CONFIGURATION
 # =====================================================
-api_key = 'joebm3IW'
+api_key = 'agNr2TyP'
 user_id = 'AAAF838728'
 pin = '0421'
 totpkey = 'SS4OWS4U3LH5YF66ZR63AYPUDE'
