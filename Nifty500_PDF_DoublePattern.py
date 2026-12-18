@@ -623,7 +623,7 @@ def fetch_full_history(symbol, token):
             "fromdate": current_start.strftime("%Y-%m-%d %H:%M"),
             "todate": current_end.strftime("%Y-%m-%d %H:%M")
         })
-        time.sleep(0.4)
+        time.sleep(1.2)
 
         if not res.get("data"):
             break
